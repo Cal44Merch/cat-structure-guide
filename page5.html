@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filters — FortyFour Category Structure Guide</title><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="guide.css">
+<style>
+/* tier cards */
+.tiermodel{display:flex;gap:14px;margin:10px 0;flex-wrap:wrap} .tcol{flex:1;min-width:220px}
+.tcard{border:1px solid var(--line);border-radius:12px;padding:16px 18px;height:100%}
+.tcard .lvl{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-faint);font-weight:700}
+.tcard h3{margin:4px 0 6px;font-size:18px} .tcard.page{border-color:#bfe6ca;background:var(--green-soft)} .tcard.label{border-color:#e8d8a8;background:var(--amber-soft)}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-top:8px}
+.badge.pg{background:#1e6e38;color:#fff} .badge.no{background:#8a5800;color:#fff} .badge.same{background:#1d1d1f;color:#fff}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:15px;margin:6px 0}
+.node{padding:8px 14px;border-radius:9px;font-weight:600;font-size:14px}
+.node.pg{background:var(--green-soft);border:1px solid #bfe6ca} .node.lbl{background:var(--amber-soft);border:1px solid #e8d8a8;color:#6b4500}
+.arr{color:var(--ink-faint)}
+/* toggle + accordion */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:6px 0 4px}
+.seg button{border:0;background:#fff;padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-quiet)}
+.seg button.on{background:var(--ink);color:#fff}
+.cat{border:1px solid var(--line-soft);border-radius:10px;margin:8px 0;overflow:hidden}
+.cathead{width:100%;display:flex;justify-content:space-between;align-items:center;background:#fff;border:0;padding:13px 18px;font-size:16px;font-weight:600;cursor:pointer;color:var(--ink)}
+.cathead:hover{background:var(--bg-soft)} .cmeta{font-size:12px;color:var(--ink-faint);font-weight:400}
+.chev{display:inline-block;transition:transform .2s} .cat.open .chev{transform:rotate(90deg)}
+.catbody{display:none;padding:6px 18px 16px;background:var(--bg-soft);border-top:1px solid var(--line-faint)} .cat.open .catbody{display:block}
+.grp{margin:12px 0}
+.grplab{font-size:12px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;margin-bottom:6px}
+.grplab.page{color:var(--blue)} .grplab.lbl{color:var(--ink-faint)}
+.tag{font-size:10px;padding:1px 7px;border-radius:10px;letter-spacing:0;text-transform:none;font-weight:600;margin-left:6px}
+.tag.pg{background:var(--blue-soft);color:var(--blue-deep)} .tag.no{background:var(--amber-soft);color:#8a5800}
+.subs{display:flex;flex-wrap:wrap;gap:7px}
+.subp{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;color:var(--blue);font-weight:500}
+.subp .cnt{color:var(--ink-faint);font-size:12px;font-weight:400}
+.filtnote{font-size:12px;color:#3b5bdb;margin-top:4px}
+.depthbadge{font-size:11px;color:var(--ink-faint)}
+@media (max-width:640px){.tiermodel{flex-direction:column}}
+</style></head><body>
+<div class="top"><span class="gname">FortyFour · Category Structure</span><a class="gtab" href="index.html">1 · Two tiers, not three</a><a class="gtab" href="page2.html">2 · Complete pages + SEO views</a><a class="gtab" href="page3.html">3 · Why fewer pages is better</a><a class="gtab" href="page4.html">4 · Product allocation</a><a class="gtab on" href="page5.html">5 · Filters</a><a class="gtab" href="page6.html">6 · Content</a></div>
+<div class="layout"><main class="content"><p class="eyebrow">Category structure · filters</p>
+<h1>Filters — the data is done</h1>
+<p class="lede">The new pages let shoppers narrow by material, color, capacity and more. The <b>filter data is already built and exported</b> — every product against its values. The developers build the filter functionality tonight. Nothing extra for us to produce.</p>
+
+<h2>Why we have filters now</h2>
+<p>The filters aren't a new feature bolted on — they're <b>the other half of having fewer sub-categories</b>. The detail we removed as separate pages didn't disappear; it moved into filters.</p>
+<div class="two-col">
+<div class="col lose"><h4>Before — detail lived in pages</h4></div>
+<div class="col win"><h4>Now — detail lives in filters</h4><p>One Tote Bags page, one Tumblers page — and the shopper picks cotton, or 17–20 oz, with a filter.</p></div>
+</div>
+<div class="callout"><b>So nothing is lost.</b> Every distinction the old sub-categories made (material, capacity, eco) is still there — as a filter instead of a page. Fewer pages + filters = the same precision, fewer thin pages. That's why building the filters matters: they carry the detail the collapse moved out of the page tree.</div>
+
+<p style="font-size:14.5px"><a href="filter-vs-page.html" style="color:var(--blue)">Related deep dive: what separates a filter from a page with its own URL →</a></p>
+<h2>The filters we are launching with</h2>
+<p>A universal core on every page, plus a few specific to each category. These six are ready now:</p>
+<div class="two-col">
+<div class="col"><h4>Universal — every page</h4><p><b>Color</b> · <b>Material</b> · <b>Eco / Recycled</b> · Price</p></div>
+<div class="col"><h4>Category-specific</h4><p><b>Capacity (oz)</b> + <b>Insulated</b> — drinkware<br><b>Type</b> (Mens / Ladies / Unisex / Youth) — apparel</p></div>
+</div>
+
+<h2>It's already exported</h2>
+<p>The file <code>IMPORT_3_attributes.csv</code> holds every product ID against its filter values — parsed from the product data. Coverage today:</p>
+<div class="stats">
+<div class="stat"><div class="stat-num">2,807</div><div class="stat-cap">products with Material (74%)</div></div>
+<div class="stat"><div class="stat-num">850</div><div class="stat-cap">tagged Eco</div></div>
+<div class="stat"><div class="stat-num">528</div><div class="stat-cap">drinkware with Capacity</div></div>
+</div>
+<div class="callout good"><b>Color is free.</b> The product database already has a governed set of 16 color groups, so color filtering needs no data work from us — the developers read it straight from the database.</div>
+
+<h2>What a filtered page looks like</h2>
+<div class="card"><div style="display:flex;gap:18px"><div style="width:190px;border-right:1px solid var(--line-soft);padding-right:16px;font-size:14px">
+<div style="font-size:11px;text-transform:uppercase;color:var(--ink-faint);font-weight:700">Material</div>▢ Cotton &amp; Canvas<br>▢ Non-Woven<br>▢ Recycled<br>
+<div style="font-size:11px;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-top:10px">Color</div>▢ 16 groups<br>
+<div style="font-size:11px;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-top:10px">Eco</div>▢ Eco / Recycled</div>
+<div style="flex:1"><div style="font-size:20px;font-weight:600">Tote Bags <span style="font-size:13px;color:var(--ink-faint);font-weight:400">· 203 products</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px"><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div><div style="background:var(--bg-soft);border-radius:8px;height:60px"></div></div></div></div></div>
+
+<h2>Who does what — and when</h2>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Us</th><th>Developers (tonight)</th></tr>
+<tr><td>Filter data</td><td>Done — exported in IMPORT_3</td><td>—</td></tr>
+<tr><td>Color</td><td>—</td><td>Read from the database (already governed)</td></tr>
+<tr><td>Filter columns + UI</td><td>—</td><td>Build the functionality</td></tr>
+</table></div>
+<div class="callout"><b>No extra work or delay on our side.</b> The thinking and the data are finished. Tonight the developers wire up the filter fields and the on-page tick-boxes, then our file drops in.</div>
+
+<details class="disclosure"><summary>What's deliberately phase 2</summary><p>Richer per-category filters — lid type, apparel size &amp; fabric, pen type, power/storage capacity — are parked. The core set above launches first; these get added in stages without blocking anything. Full list in <code>DEV_attribute-columns-needed.csv</code>.</p></details>
+
+<div class="verdict">Filter data is built and exported; the developers build the functionality tonight. <span>Same story as the categories — already done, no delay.</span></div>
+<div class="pgnav"><a class="pg" href="page4.html">← 4 · Product allocation</a><a class="pg next" href="page6.html">6 · Content →</a></div></main><aside class="toc-rail"><div class="toc-sticky"><p class="toc-title">On this page</p><nav class="toc"><ul id="tocList"></ul></nav></div></aside></div>
+<script src="guide.js"></script>
+</body></html>

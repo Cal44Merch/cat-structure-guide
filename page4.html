@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product allocation — FortyFour Category Structure Guide</title><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="guide.css">
+<style>
+/* tier cards */
+.tiermodel{display:flex;gap:14px;margin:10px 0;flex-wrap:wrap} .tcol{flex:1;min-width:220px}
+.tcard{border:1px solid var(--line);border-radius:12px;padding:16px 18px;height:100%}
+.tcard .lvl{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-faint);font-weight:700}
+.tcard h3{margin:4px 0 6px;font-size:18px} .tcard.page{border-color:#bfe6ca;background:var(--green-soft)} .tcard.label{border-color:#e8d8a8;background:var(--amber-soft)}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-top:8px}
+.badge.pg{background:#1e6e38;color:#fff} .badge.no{background:#8a5800;color:#fff} .badge.same{background:#1d1d1f;color:#fff}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:15px;margin:6px 0}
+.node{padding:8px 14px;border-radius:9px;font-weight:600;font-size:14px}
+.node.pg{background:var(--green-soft);border:1px solid #bfe6ca} .node.lbl{background:var(--amber-soft);border:1px solid #e8d8a8;color:#6b4500}
+.arr{color:var(--ink-faint)}
+/* toggle + accordion */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:6px 0 4px}
+.seg button{border:0;background:#fff;padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-quiet)}
+.seg button.on{background:var(--ink);color:#fff}
+.cat{border:1px solid var(--line-soft);border-radius:10px;margin:8px 0;overflow:hidden}
+.cathead{width:100%;display:flex;justify-content:space-between;align-items:center;background:#fff;border:0;padding:13px 18px;font-size:16px;font-weight:600;cursor:pointer;color:var(--ink)}
+.cathead:hover{background:var(--bg-soft)} .cmeta{font-size:12px;color:var(--ink-faint);font-weight:400}
+.chev{display:inline-block;transition:transform .2s} .cat.open .chev{transform:rotate(90deg)}
+.catbody{display:none;padding:6px 18px 16px;background:var(--bg-soft);border-top:1px solid var(--line-faint)} .cat.open .catbody{display:block}
+.grp{margin:12px 0}
+.grplab{font-size:12px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;margin-bottom:6px}
+.grplab.page{color:var(--blue)} .grplab.lbl{color:var(--ink-faint)}
+.tag{font-size:10px;padding:1px 7px;border-radius:10px;letter-spacing:0;text-transform:none;font-weight:600;margin-left:6px}
+.tag.pg{background:var(--blue-soft);color:var(--blue-deep)} .tag.no{background:var(--amber-soft);color:#8a5800}
+.subs{display:flex;flex-wrap:wrap;gap:7px}
+.subp{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;color:var(--blue);font-weight:500}
+.subp .cnt{color:var(--ink-faint);font-size:12px;font-weight:400}
+.filtnote{font-size:12px;color:#3b5bdb;margin-top:4px}
+.depthbadge{font-size:11px;color:var(--ink-faint)}
+@media (max-width:640px){.tiermodel{flex-direction:column}}
+</style></head><body>
+<div class="top"><span class="gname">FortyFour · Category Structure</span><a class="gtab" href="index.html">1 · Two tiers, not three</a><a class="gtab" href="page2.html">2 · Complete pages + SEO views</a><a class="gtab" href="page3.html">3 · Why fewer pages is better</a><a class="gtab on" href="page4.html">4 · Product allocation</a><a class="gtab" href="page5.html">5 · Filters</a><a class="gtab" href="page6.html">6 · Content</a></div>
+<div class="layout"><main class="content"><p class="eyebrow">Category structure · the work involved</p>
+<h1>Product allocation — already done</h1>
+<p class="lede">Every product is already assigned to its new categories. This isn't a re-tagging project with weeks of manual work — it's a <b>spreadsheet import</b>. The allocation exists today; the developer just loads it.</p>
+
+<h2>Before vs after the allocation</h2>
+<p>Under the old structure, products were spread across more sub-categories. The new structure consolidates them — fewer categories, one marked as the primary, the rest kept for browsing.</p>
+<div class="stats">
+<div class="stat"><div class="stat-num">153 → 90</div><div class="stat-cap">distinct sub-categories</div></div>
+<div class="stat"><div class="stat-num">2.46 → 2.25</div><div class="stat-cap">avg categories per product</div></div>
+<div class="stat"><div class="stat-num">3,778</div><div class="stat-cap">products already mapped</div></div>
+</div>
+
+<h2>What it looks like for one product</h2>
+<div class="two-col">
+<div class="col lose"><h4>Before — a cotton eco tote</h4><p>Tagged into several near-duplicate sub-categories:</p><p style="font-size:14px"><code>Tote Bags — Non-Woven</code> · <code>Eco Bags</code> · <code>Drawstring Sports Packs</code></p><p class="muted">Several sub-categories, none marked primary.</p></div>
+<div class="col win"><h4>After</h4><p>One home + filters:</p><p style="font-size:14px"><b>Tote Bags</b> (primary) &nbsp;+&nbsp; Material: Cotton &nbsp;+&nbsp; Eco: Yes</p><p class="muted">One ranking page; still found under cotton, eco, totes.</p></div>
+</div>
+
+<h2>What happened to the old sub-categories</h2>
+<p>Demand decided everything. Three outcomes:</p>
+<div class="two-col">
+<div class="col win"><h4>Kept as a page (70)</h4><p>Every sub-category our SEO agency has <b>proven search volume</b> for, plus the strong standalone ones.</p><p style="font-size:13px;color:var(--ink-quiet)">e.g. Tumblers — Stainless Steel (8,000), Tote Bags — Cotton &amp; Canvas (2,900), Water Bottles — Glass (570), Lanyards (1,300), T-Shirts (6,600).</p></div>
+<div class="col"><h4>Collapsed → filter (11) · Merged (38)</h4><p>Only the <b>un-researched</b> variants. Material variants with no separate demand became filters; thin/duplicate categories merged up.</p><p style="font-size:13px;color:var(--ink-quiet)">filter: Tote Bags — Non-Woven / Nylon / Eco → a Material filter on Tote Bags. Awards — Crystal / Plaques → Awards. <br>merged: Chocolate · Cookies · Popcorn → Snacks (no keyword on each).</p></div>
+</div>
+<div class="callout good"><b>The key:</b> where the agency proved demand <b>per material</b> (Water Bottles — Glass / Plastic / Aluminum each have their own keyword), each stays its <b>own page</b>. Where there's one keyword for the whole type (Tote Bags), it's one page + a filter. The structure follows the search data — 70 kept, 11 collapsed, 38 merged.</div>
+
+<h2>Is there work or delay here? No.</h2>
+<p>The allocation is finished and sits in one file — <code>IMPORT_1_categories.csv</code> — every product ID against its new categories, with the primary listed first. Loading it is the same import process used today.</p>
+<div class="table-scroll"><table class="compare">
+<tr><th>Step</th><th>What</th><th>Effort</th></tr>
+<tr><td>1</td><td>Create the 74 sub-categories in the backend</td><td>One-off admin setup (<code>IMPORT_0</code>)</td></tr>
+<tr><td>2</td><td>Import product → categories</td><td>One import, replaces old assignments cleanly</td></tr>
+<tr><td>3</td><td>Reconcile ~194 odd-format product IDs</td><td>Small data tidy before import</td></tr>
+</table></div>
+<div class="callout"><b>Why no delay:</b> the import <b>replaces</b> the category field — so it's a clean swap from old assignments to new in one load, not a product-by-product edit. The thinking work (which product goes where) is already done.</div>
+
+<div class="verdict">Product allocation is built, not pending. Create the categories, reconcile a handful of IDs, run one import. <span>No re-tagging project, no weeks of work.</span></div>
+<div class="pgnav"><a class="pg" href="page3.html">← 3 · Why fewer pages is better</a><a class="pg next" href="page5.html">5 · Filters →</a></div></main><aside class="toc-rail"><div class="toc-sticky"><p class="toc-title">On this page</p><nav class="toc"><ul id="tocList"></ul></nav></div></aside></div>
+<script src="guide.js"></script>
+</body></html>

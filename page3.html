@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why fewer pages is better — FortyFour Category Structure Guide</title><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="guide.css">
+<style>
+/* tier cards */
+.tiermodel{display:flex;gap:14px;margin:10px 0;flex-wrap:wrap} .tcol{flex:1;min-width:220px}
+.tcard{border:1px solid var(--line);border-radius:12px;padding:16px 18px;height:100%}
+.tcard .lvl{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink-faint);font-weight:700}
+.tcard h3{margin:4px 0 6px;font-size:18px} .tcard.page{border-color:#bfe6ca;background:var(--green-soft)} .tcard.label{border-color:#e8d8a8;background:var(--amber-soft)}
+.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;margin-top:8px}
+.badge.pg{background:#1e6e38;color:#fff} .badge.no{background:#8a5800;color:#fff} .badge.same{background:#1d1d1f;color:#fff}
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:15px;margin:6px 0}
+.node{padding:8px 14px;border-radius:9px;font-weight:600;font-size:14px}
+.node.pg{background:var(--green-soft);border:1px solid #bfe6ca} .node.lbl{background:var(--amber-soft);border:1px solid #e8d8a8;color:#6b4500}
+.arr{color:var(--ink-faint)}
+/* toggle + accordion */
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:6px 0 4px}
+.seg button{border:0;background:#fff;padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer;color:var(--ink-quiet)}
+.seg button.on{background:var(--ink);color:#fff}
+.cat{border:1px solid var(--line-soft);border-radius:10px;margin:8px 0;overflow:hidden}
+.cathead{width:100%;display:flex;justify-content:space-between;align-items:center;background:#fff;border:0;padding:13px 18px;font-size:16px;font-weight:600;cursor:pointer;color:var(--ink)}
+.cathead:hover{background:var(--bg-soft)} .cmeta{font-size:12px;color:var(--ink-faint);font-weight:400}
+.chev{display:inline-block;transition:transform .2s} .cat.open .chev{transform:rotate(90deg)}
+.catbody{display:none;padding:6px 18px 16px;background:var(--bg-soft);border-top:1px solid var(--line-faint)} .cat.open .catbody{display:block}
+.grp{margin:12px 0}
+.grplab{font-size:12px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;margin-bottom:6px}
+.grplab.page{color:var(--blue)} .grplab.lbl{color:var(--ink-faint)}
+.tag{font-size:10px;padding:1px 7px;border-radius:10px;letter-spacing:0;text-transform:none;font-weight:600;margin-left:6px}
+.tag.pg{background:var(--blue-soft);color:var(--blue-deep)} .tag.no{background:var(--amber-soft);color:#8a5800}
+.subs{display:flex;flex-wrap:wrap;gap:7px}
+.subp{background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;color:var(--blue);font-weight:500}
+.subp .cnt{color:var(--ink-faint);font-size:12px;font-weight:400}
+.filtnote{font-size:12px;color:#3b5bdb;margin-top:4px}
+.depthbadge{font-size:11px;color:var(--ink-faint)}
+@media (max-width:640px){.tiermodel{flex-direction:column}}
+</style></head><body>
+<div class="top"><span class="gname">FortyFour · Category Structure</span><a class="gtab" href="index.html">1 · Two tiers, not three</a><a class="gtab" href="page2.html">2 · Complete pages + SEO views</a><a class="gtab on" href="page3.html">3 · Why fewer pages is better</a><a class="gtab" href="page4.html">4 · Product allocation</a><a class="gtab" href="page5.html">5 · Filters</a><a class="gtab" href="page6.html">6 · Content</a></div>
+<div class="layout"><main class="content"><p class="eyebrow">Category structure · the case</p>
+<h1>Why fewer pages is better</h1>
+<p class="lede">Collapsing the third tier into filters takes the catalog from roughly <b>234 pages to 106</b> (95 full category pages + 11 SEO landing views). That isn't just tidier — it's better for how Google ranks us and how customers find things. Here's the number, then the two reasons.</p>
+
+<h2>The page count</h2>
+<div class="stats">
+<div class="stat"><div class="stat-num" style="color:var(--red)">~234</div><div class="stat-cap">pages before — a page at every tier</div></div>
+<div class="stat"><div class="stat-num" style="color:var(--green)">~106</div><div class="stat-cap">pages after — 95 category pages + 11 SEO views</div></div>
+<div class="stat"><div class="stat-num">~55%</div><div class="stat-cap">fewer pages to build &amp; maintain</div></div>
+</div>
+<div class="table-scroll"><table class="compare">
+<tr><th>Tier</th><th>Before (V3)</th><th>After</th></tr>
+<tr><td>Main category pages</td><td>14</td><td>14</td></tr>
+<tr><td>Grouping pages</td><td>66</td><td>0 — now nav labels</td></tr>
+<tr><td>Sub-category pages</td><td>153</td><td>90</td></tr>
+<tr><td><b>Total pages</b></td><td><b>~234</b></td><td><b>~106</b></td></tr>
+</table></div>
+
+<div class="callout good"><b>Every page our agency has search volume for is kept.</b> The rule: proven keyword demand = its own page, always. We only simplified the <i>un-researched</i> long tail — thin or duplicate sub-categories with no search behind them. Nothing the agency wants to rank was removed.</div>
+<h2>Reason 1 — SEO</h2>
+<p>On a brand-new website with no authority yet, <b>where</b> our ranking strength goes matters enormously. Splitting it across near-identical pages wastes it.</p>
+<div class="two-col">
+<div class="col lose"><h4>The old way hurts us</h4><p><b>Pages compete with each other.</b> Four tote pages (cotton, non-woven, nylon, eco) all target "tote bags" — Google has to pick one and splits our strength across them. SEO calls this <em>cannibalization</em>.</p><p><b>Thin pages look weak.</b> A page with 30 products and a sentence reads as low-value — and a pile of them can drag the whole site down (Google's "helpful content" judges sitewide).</p></div>
+<div class="col win"><h4>The new way helps us</h4><p><b>One strong page per topic.</b> "Custom tote bags" gets ~2,900 searches a month. One Tote Bags page collects all of that demand instead of four pages dividing it.</p><p><b>Real depth.</b> 203 products on one page with filters reads as a serious, useful destination — exactly what Google wants to rank.</p></div>
+</div>
+<blockquote>"The 4 types of tote bags should really just be product pages and 'tote bags' should be a category with a nice landing page… the keyword traffic is dictating a simpler structure."<br><span style="font-style:normal;color:var(--ink-faint)">— Tasty Placements, our SEO agency (independently)</span></blockquote>
+
+<h2>Reason 2 — Navigation</h2>
+<p>The same simplification helps the shopper, not just the search engine.</p>
+<div class="two-col">
+<div class="col lose"><h4>Three tiers = more friction</h4><p>The customer clicks Bags → Tote Bags → then has to choose a material page before they even see products. Each extra page is a place to get lost or drop off. And nobody shops by going "to the cotton department."</p></div>
+<div class="col win"><h4>Two tiers + filters = control</h4><p>The customer reaches Tote Bags and immediately sees all 203, then narrows with a click — cotton, eco, a colour — combining filters freely. Fewer pages to wade through, more power once they arrive. The grouping label still organizes the menu, it just isn't a dead-end page.</p></div>
+</div>
+
+<h2>Why it's better, in one line</h2>
+<div class="verdict">Fewer, stronger pages rank better and are easier to navigate — and it's exactly what our SEO agency recommended. <span>Same catalog, same products, simpler structure.</span></div>
+<div class="pgnav"><a class="pg" href="page2.html">← 2 · Complete pages + SEO views</a><a class="pg next" href="page4.html">4 · Product allocation →</a></div></main><aside class="toc-rail"><div class="toc-sticky"><p class="toc-title">On this page</p><nav class="toc"><ul id="tocList"></ul></nav></div></aside></div>
+<script src="guide.js"></script>
+</body></html>

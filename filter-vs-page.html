@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filter vs own page — FortyFour Category Structure Guide</title><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="guide.css">
+<style>
+.pagemock{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:var(--shadow-sm)}
+.pagemock .url{padding:8px 14px;background:var(--bg-soft);border-bottom:1px solid var(--line-soft);font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--ink-quiet);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pagemock .ph{padding:12px 16px;border-bottom:1px solid var(--line-soft)}
+.pagemock .ph .h1{font-weight:650;font-size:16px}
+.pagemock .ph .intro{font-size:12px;color:var(--ink-quiet);margin-top:4px}
+.pagemock .pb{display:flex;gap:12px;padding:12px 16px}
+.facet{width:120px;border-right:1px solid var(--line-faint);padding-right:10px;font-size:11px;color:var(--ink-quiet)}
+.facet .ft{font-size:10px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;color:var(--ink-faint);margin:6px 0 3px}
+.facet .on{color:var(--blue);font-weight:700}
+.grid{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid div{background:var(--bg-soft);border-radius:7px;height:44px}
+.grid div.cotton{background:var(--green-soft);border:1px solid #bfe6ca}
+.pagemock .seo{padding:10px 16px;border-top:1px solid var(--line-soft);font-size:11.5px;color:var(--ink-quiet);background:var(--blue-soft)}
+.tag-yes{color:var(--green);font-weight:700}
+.tag-no{color:var(--ink-faint)}
+</style></head><body>
+<div class="top"><span class="gname">FortyFour · Category Structure</span><a class="gtab" href="index.html">1 · Two tiers, not three</a><a class="gtab" href="page2.html">2 · Complete pages + SEO views</a><a class="gtab" href="page3.html">3 · Why fewer pages is better</a><a class="gtab" href="page4.html">4 · Product allocation</a><a class="gtab" href="page5.html">5 · Filters</a><a class="gtab" href="page6.html">6 · Content</a><a class="gtab on" href="filter-vs-page.html">Deep dive · Filter vs page</a></div>
+<div class="layout"><main class="content"><p class="eyebrow">Category structure · deep dive</p>
+<h1>A filter vs its own page — what's actually different?</h1>
+<p class="lede">Both show a shopper exactly the cotton tote bags. So why does Cotton &amp; Canvas get its own page while Non-Woven is "just" a filter? Short answer: <b>a filter serves the shopper who is already on the site; a page captures the searcher who is still on Google.</b></p>
+
+<h2>Same products, two ways in</h2>
+<div class="two-col">
+<div class="col"><h4 style="color:var(--ink)">Filter — tick a box on Tote Bags</h4>
+<div class="pagemock">
+<div class="url">…/catalog/bags/tote-bags<b>?material=cotton-canvas</b></div>
+<div class="ph"><div class="h1">Tote Bags</div><div class="intro">Same page, same heading — the list just narrowed.</div></div>
+<div class="pb"><div class="facet"><div class="ft">Material</div><div class="on">☑ Cotton &amp; Canvas</div><div>☐ Non-Woven</div><div>☐ Nylon &amp; Poly</div><div class="ft">Color</div><div>☐ Navy ☐ Red …</div></div>
+<div class="grid"><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div></div></div>
+</div></div>
+<div class="col"><h4 style="color:var(--ink)">Own page — Tote Bags - Cotton &amp; Canvas</h4>
+<div class="pagemock">
+<div class="url">…/catalog/bags/tote-bags/<b>tote-bags-cotton-and-canvas</b></div>
+<div class="ph"><div class="h1">Custom Cotton &amp; Canvas Tote Bags</div><div class="intro">Own heading + intro paragraph written for this exact search.</div></div>
+<div class="pb"><div class="facet"><div class="ft">Color</div><div>☐ Navy ☐ Red …</div><div class="ft">Capacity</div><div>☐ Sizes …</div></div>
+<div class="grid"><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div><div class="cotton"></div></div></div>
+<div class="seo">+ SEO content sections &amp; FAQ beneath the product table — content written to rank for "custom cotton tote bags"</div>
+</div></div>
+</div>
+<p>The shopper sees the same six cotton totes either way. Everything that differs is about <b>Google and the words on the page</b>.</p>
+
+<h2>The differences that matter</h2>
+<div class="table-scroll"><table class="compare">
+<tr><th></th><th>Filter (e.g. Non-Woven)</th><th>Own page (e.g. Cotton &amp; Canvas)</th></tr>
+<tr><td>URL</td><td>Parameter on the parent (<code>?material=…</code>) — not a separate destination</td><td><span class="tag-yes">Permanent URL</span> of its own that can be linked, bookmarked, advertised</td></tr>
+<tr><td>Can rank on Google</td><td><span class="tag-no">No</span> — Google treats filtered states as the same page; we don't ask it to index every tick-box combination</td><td><span class="tag-yes">Yes</span> — its own title tag, heading, and copy compete for "custom cotton tote bags" (2,900 searches/mo)</td></tr>
+<tr><td>Its own words</td><td>None — parent's heading and content stay</td><td>Own H1, intro, SEO sections, FAQ — written for that buyer</td></tr>
+<tr><td>In the nav menu</td><td>No — it's on-page UI</td><td>Yes — listed under "All Tote Bags"</td></tr>
+<tr><td>PPC landing page</td><td>Weak (generic heading)</td><td><span class="tag-yes">Strong</span> — ad for cotton totes lands on a cotton totes page</td></tr>
+<tr><td>Cost to us</td><td>Free once attributes exist — every value is automatically a filter</td><td>Real — needs its own content written (page 6), and a thin or unwanted page hurts more than helps</td></tr>
+<tr><td>Combinable</td><td><span class="tag-yes">Yes</span> — cotton + navy + large in one view</td><td>One fixed slice (though its own filters still work on it)</td></tr>
+</table></div>
+
+<h2>So when does a slice earn a page?</h2>
+<div class="callout good"><b>The rule: people searching for it on Google = page. Nobody searching = filter.</b> "Custom cotton tote bags" gets 2,900 searches a month — a page can win that traffic, so it earns its URL and its content. "Non-woven tote bags" gets ~0 — a page would be pure maintenance with no traffic to win, but the shopper who cares can still narrow to non-woven in one click.</div>
+<p>That's the whole logic of the six families on page 2: every slice with proven searches kept a page (11 of them); every slice without became a filter. And because a page's products are defined by the same attribute the filter uses, the cotton page is literally <b>the parent page with the cotton filter pre-applied</b> — plus its own URL and its own words. That's why we call them pre-filtered views.</p>
+
+<div class="verdict">A filter narrows a page for someone already here. A page exists to be found from outside — own URL, own words, own Google ranking. <span>Demand decides: searches → page; no searches → filter. Same products either way.</span></div>
+<div class="pgnav"><a class="pg" href="page2.html">← 2 · Complete pages + SEO views</a><a class="pg next" href="page5.html">5 · Filters →</a></div></main><aside class="toc-rail"><div class="toc-sticky"><p class="toc-title">On this page</p><nav class="toc"><ul id="tocList"></ul></nav></div></aside></div>
+<script src="guide.js"></script>
+</body></html>
